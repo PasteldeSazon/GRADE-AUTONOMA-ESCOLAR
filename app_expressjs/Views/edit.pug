@@ -1,0 +1,27 @@
+doctype html
+html
+  head
+    meta(charset='utf-8')
+    title Edit Cliente
+    link(rel='stylesheet' href='https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.2/css/bootstrap.min.css')
+  body
+    .container.mt-5
+      .modal-dialog
+        .modal-body
+          form(role='form' method='POST' action='/edit/' + client.id)
+            div.form-group
+              label(for='nome') Nome:
+              input#nome.form-control(type='text' placeholder='Seu nome' name='nome' value=client.nome)
+            div.form-group
+              label(for='sala') Sua Sala de Aula:
+              select#sala.form-control(type='text' placeholder='Sua sala de aula' name='sala' value=client.sala)
+                option(value='101 integral') 101 integral
+                option(value='101 regular') 101 regular
+                option(value='102 integral') 102 integral
+                option(value='102 regular') 102 regular
+                option(value='201 integral') 201 integral
+                option(value='201 regular') 201 regular
+                option(value='202 integral') 202 integral
+                option(value='301 integral') 301 integral
+
+            button.btn.btn-primary(type='submit') Editar Cliente 
